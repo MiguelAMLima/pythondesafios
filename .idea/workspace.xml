@@ -4,14 +4,28 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6c8b9acb-6ac1-4475-9a76-df07543ea938" name="Changes" comment="Desafios resolvidos até o 106">
-      <change afterPath="$PROJECT_DIR$/desafio107.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/desafio108.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/desafio109.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/desafio110.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/desafio111.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/desafio112.py" afterDir="false" />
+    <list default="true" id="6c8b9acb-6ac1-4475-9a76-df07543ea938" name="Changes" comment="Desafios adicionados até o 112">
+      <change afterPath="$PROJECT_DIR$/desafio107/moeda.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/desafio108/moeda.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/desafio108/teste.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/desafio109/moeda.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/desafio109/teste.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/desafio110/moeda.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/desafio110/teste.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/desafio111/utilidadesCeV/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/desafio111/utilidadesCeV/dado/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/desafio111/utilidadesCeV/moeda/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/desafio112/utilidadesCeV/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/desafio112/utilidadesCeV/dado/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/desafio112/utilidadesCeV/moeda/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/pythondesafios.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/pythondesafios.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/desafio107.py" beforeDir="false" afterPath="$PROJECT_DIR$/desafio107/teste.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/desafio108.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/desafio109.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/desafio110.py" beforeDir="false" afterPath="$PROJECT_DIR$/desafio111/teste.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/desafio111.py" beforeDir="false" afterPath="$PROJECT_DIR$/desafio112/teste.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/desafio112.py" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -53,55 +67,71 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Python.desafio081.executor&quot;: &quot;Run&quot;,
-    &quot;Python.desafio082.executor&quot;: &quot;Run&quot;,
-    &quot;Python.desafio083.executor&quot;: &quot;Run&quot;,
-    &quot;Python.desafio084.executor&quot;: &quot;Run&quot;,
-    &quot;Python.desafio085.executor&quot;: &quot;Run&quot;,
-    &quot;Python.desafio086.executor&quot;: &quot;Run&quot;,
-    &quot;Python.desafio087.executor&quot;: &quot;Run&quot;,
-    &quot;Python.desafio088.executor&quot;: &quot;Run&quot;,
-    &quot;Python.desafio089.executor&quot;: &quot;Run&quot;,
-    &quot;Python.desafio090.executor&quot;: &quot;Run&quot;,
-    &quot;Python.desafio091.executor&quot;: &quot;Run&quot;,
-    &quot;Python.desafio092.executor&quot;: &quot;Run&quot;,
-    &quot;Python.desafio093.executor&quot;: &quot;Run&quot;,
-    &quot;Python.desafio094.executor&quot;: &quot;Run&quot;,
-    &quot;Python.desafio095.executor&quot;: &quot;Run&quot;,
-    &quot;Python.desafio096.executor&quot;: &quot;Run&quot;,
-    &quot;Python.desafio097.executor&quot;: &quot;Run&quot;,
-    &quot;Python.desafio098.executor&quot;: &quot;Run&quot;,
-    &quot;Python.desafio099.executor&quot;: &quot;Run&quot;,
-    &quot;Python.desafio100.executor&quot;: &quot;Run&quot;,
-    &quot;Python.desafio101.executor&quot;: &quot;Run&quot;,
-    &quot;Python.desafio102.executor&quot;: &quot;Run&quot;,
-    &quot;Python.desafio103.executor&quot;: &quot;Run&quot;,
-    &quot;Python.desafio104.executor&quot;: &quot;Run&quot;,
-    &quot;Python.desafio105.executor&quot;: &quot;Run&quot;,
-    &quot;Python.desafio106.executor&quot;: &quot;Run&quot;,
-    &quot;Python.main.executor&quot;: &quot;Run&quot;,
-    &quot;Python.review.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/Miguel Lima/PycharmProjects/pythondesafios&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;inlay.hints&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python.desafio081.executor": "Run",
+    "Python.desafio082.executor": "Run",
+    "Python.desafio083.executor": "Run",
+    "Python.desafio084.executor": "Run",
+    "Python.desafio085.executor": "Run",
+    "Python.desafio086.executor": "Run",
+    "Python.desafio087.executor": "Run",
+    "Python.desafio088.executor": "Run",
+    "Python.desafio089.executor": "Run",
+    "Python.desafio090.executor": "Run",
+    "Python.desafio091.executor": "Run",
+    "Python.desafio092.executor": "Run",
+    "Python.desafio093.executor": "Run",
+    "Python.desafio094.executor": "Run",
+    "Python.desafio095.executor": "Run",
+    "Python.desafio096.executor": "Run",
+    "Python.desafio097.executor": "Run",
+    "Python.desafio098.executor": "Run",
+    "Python.desafio099.executor": "Run",
+    "Python.desafio100.executor": "Run",
+    "Python.desafio101.executor": "Run",
+    "Python.desafio102.executor": "Run",
+    "Python.desafio103.executor": "Run",
+    "Python.desafio104.executor": "Run",
+    "Python.desafio105.executor": "Run",
+    "Python.desafio106.executor": "Run",
+    "Python.main.executor": "Run",
+    "Python.review.executor": "Run",
+    "Python.teste (1).executor": "Run",
+    "Python.teste (2).executor": "Run",
+    "Python.teste (3).executor": "Run",
+    "Python.teste (4).executor": "Run",
+    "Python.teste (5).executor": "Run",
+    "Python.teste.executor": "Run",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "C:/Users/Miguel Lima/PycharmProjects/pythondesafios",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "inlay.hints"
   }
-}</component>
-  <component name="RunManager" selected="Python.desafio106">
-    <configuration name="desafio102" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Miguel Lima\PycharmProjects\pythondesafios" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Miguel Lima\PycharmProjects\pythondesafios\desafio107" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Python.teste (5)">
+    <configuration name="teste (1)" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="pythondesafios" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -110,13 +140,13 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/desafio108" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <option name="DEBUG_JUST_MY_CODE" value="false" />
       <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/desafio102.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/desafio108/teste.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -125,7 +155,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="desafio103" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="teste (2)" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="pythondesafios" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -134,13 +164,13 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/desafio109" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <option name="DEBUG_JUST_MY_CODE" value="false" />
       <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/desafio103.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/desafio109/teste.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -149,7 +179,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="desafio104" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="teste (3)" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="pythondesafios" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -158,13 +188,13 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/desafio110" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <option name="DEBUG_JUST_MY_CODE" value="false" />
       <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/desafio104.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/desafio110/teste.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -173,7 +203,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="desafio105" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="teste (4)" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="pythondesafios" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -182,13 +212,13 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/desafio111" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <option name="DEBUG_JUST_MY_CODE" value="false" />
       <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/desafio105.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/desafio111/teste.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -197,7 +227,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="desafio106" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="teste (5)" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="pythondesafios" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -206,13 +236,13 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/desafio112" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <option name="DEBUG_JUST_MY_CODE" value="false" />
       <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/desafio106.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/desafio112/teste.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -223,11 +253,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Python.desafio106" />
-        <item itemvalue="Python.desafio105" />
-        <item itemvalue="Python.desafio104" />
-        <item itemvalue="Python.desafio103" />
-        <item itemvalue="Python.desafio102" />
+        <item itemvalue="Python.teste (5)" />
+        <item itemvalue="Python.teste (4)" />
+        <item itemvalue="Python.teste (3)" />
+        <item itemvalue="Python.teste (2)" />
+        <item itemvalue="Python.teste (1)" />
       </list>
     </recent_temporary>
   </component>
@@ -474,7 +504,15 @@
       <option name="project" value="LOCAL" />
       <updated>1790807978165</updated>
     </task>
-    <option name="localTasksCounter" value="31" />
+    <task id="LOCAL-00031" summary="Desafios adicionados até o 112">
+      <option name="closed" value="true" />
+      <created>1790903554991</created>
+      <option name="number" value="00031" />
+      <option name="presentableId" value="LOCAL-00031" />
+      <option name="project" value="LOCAL" />
+      <updated>1790903554991</updated>
+    </task>
+    <option name="localTasksCounter" value="32" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -493,7 +531,6 @@
   </component>
   <component name="VcsManagerConfiguration">
     <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
-    <MESSAGE value="Desafios resolvidos até o 045" />
     <MESSAGE value="Desafios da aula 13 adicionados" />
     <MESSAGE value="Desafios resolvidos até o 053" />
     <MESSAGE value="Desafios resolvidos até o 056" />
@@ -518,6 +555,7 @@
     <MESSAGE value="Desafios resolvidos até o 100" />
     <MESSAGE value="Desafios adicionados até o 106" />
     <MESSAGE value="Desafios resolvidos até o 106" />
-    <option name="LAST_COMMIT_MESSAGE" value="Desafios resolvidos até o 106" />
+    <MESSAGE value="Desafios adicionados até o 112" />
+    <option name="LAST_COMMIT_MESSAGE" value="Desafios adicionados até o 112" />
   </component>
 </project>
